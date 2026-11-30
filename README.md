@@ -40,6 +40,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/pavankumar7286/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/pavankumar7286/LeetCode/tree/master/0867-transpose-matrix) |
 | [1518-water-bottles](https://github.com/pavankumar7286/LeetCode/tree/master/1518-water-bottles) |
 ## Array
@@ -54,6 +55,7 @@
 | [0035-search-insert-position](https://github.com/pavankumar7286/LeetCode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/pavankumar7286/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/pavankumar7286/LeetCode/tree/master/0053-maximum-subarray) |
+| [0059-spiral-matrix-ii](https://github.com/pavankumar7286/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/pavankumar7286/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/pavankumar7286/LeetCode/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/pavankumar7286/LeetCode/tree/master/0128-longest-consecutive-sequence) |
@@ -257,6 +259,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/pavankumar7286/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/pavankumar7286/LeetCode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/pavankumar7286/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
