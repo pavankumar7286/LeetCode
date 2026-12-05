@@ -274,5 +274,6 @@
 ## Linked List
 |  |
 | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/pavankumar7286/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0234-palindrome-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
