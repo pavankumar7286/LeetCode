@@ -14,6 +14,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/pavankumar7286/LeetCode/tree/master/0989-add-to-array-form-of-integer) |
 | [1137-n-th-tribonacci-number](https://github.com/pavankumar7286/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1518-water-bottles](https://github.com/pavankumar7286/LeetCode/tree/master/1518-water-bottles) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -205,6 +206,7 @@
 | [0394-decode-string](https://github.com/pavankumar7286/LeetCode/tree/master/0394-decode-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pavankumar7286/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/pavankumar7286/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -276,4 +278,5 @@
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/pavankumar7286/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0234-palindrome-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 <!---LeetCode Topics End-->
