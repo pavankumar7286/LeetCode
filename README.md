@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pavankumar7286/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/pavankumar7286/LeetCode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/pavankumar7286/LeetCode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/pavankumar7286/LeetCode/tree/master/0066-plus-one) |
@@ -24,6 +25,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pavankumar7286/LeetCode/tree/master/0002-add-two-numbers) |
 | [0231-power-of-two](https://github.com/pavankumar7286/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/pavankumar7286/LeetCode/tree/master/0394-decode-string) |
@@ -276,6 +278,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pavankumar7286/LeetCode/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/pavankumar7286/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0234-palindrome-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/pavankumar7286/LeetCode/tree/master/0328-odd-even-linked-list) |
