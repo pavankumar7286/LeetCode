@@ -9,17 +9,16 @@
  * }
  */
 class Solution {
-    public int size(ListNode head){
-        ListNode curr = head;
+    public int sizeOfLinkedList(ListNode head){
         int count = 0;
-        while(curr!=null){
+        ListNode curr = head;
+        while(curr != null){
             count++;
             curr = curr.next;
         }
         return count;
-
     }
-    public ListNode reverse(ListNode head){
+    public ListNode reverseLinkedList(ListNode head){
         ListNode curr = head;
         ListNode pre = null;
 
@@ -32,33 +31,31 @@ class Solution {
         return pre;
     }
     public int[] nextLargerNodes(ListNode head) {
-        
-        int length = size(head);
-        int[] arr = new int[length];
+        int size = sizeOfLinkedList(head);
+        int[] arr = new int[size];
 
-        ListNode newLL = reverse(head);
-        ListNode curr = newLL.next ;
-
+        ListNode nhead = reverseLinkedList(head);
         Stack<Integer> st = new Stack<>();
-        st.push(newLL.val);
-        int ptr = length - 2;
+        st.push(nhead.val);
+        ListNode curr = nhead.next;
+        int ptr = size - 2;
 
-        while(ptr>=0){
+        while(ptr >= 0){
             int ele = curr.val;
             curr = curr.next;
 
-            while(st.size() > 0 && st.peek()<=ele){
+            while(st.size()>0 && st.peek()<=ele){
                 st.pop();
             }
-            if(st.size()==0){
-                arr[ptr] = 0;
-            }else{
+            if(st.size()!=0){
                 arr[ptr] = st.peek();
+            }else{
+                arr[ptr] = 0;
             }
             st.push(ele);
             ptr--;
+
         }
         return arr;
-
-    }
+    }    
 }
