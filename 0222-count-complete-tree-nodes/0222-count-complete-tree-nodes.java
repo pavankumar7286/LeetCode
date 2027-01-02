@@ -18,32 +18,28 @@ class Solution {
         if(root == null){
             return 0;
         }
-        int left = leftHeight(root);
         int right = rightHeight(root);
-
+        int left = leftHeight(root);
         if(left == right){
             return (1 << right) - 1;
         }
 
-        int leftAns = countNodes(root.left);
-        int rightAns = countNodes(root.right);
-
-        return leftAns + rightAns + 1 ;
-    }
-    public int leftHeight(TreeNode root){
-        int h =0;
-        while(root!=null){
-            h++;
-            root = root.left;
-        }
-        return h;
+        return countNodes(root.right) + countNodes(root.left) + 1;
     }
     public int rightHeight(TreeNode root){
-        int h =0;
-        while(root!=null){
+        int h = 0;
+        while(root != null){
             h++;
             root = root.right;
         }
         return h;
     }
-}
+    public int leftHeight(TreeNode root){
+        int h = 0;
+        while(root != null){
+            h++;
+            root = root.left;
+        }
+        return h;
+    }
+} 
